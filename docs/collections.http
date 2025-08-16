@@ -1,0 +1,10 @@
+@baseURL = http://localhost
+
+###
+GET {{baseURL}}
+
+###
+GET {{baseURL}}/api/health
+
+###
+GET {{baseURL}}/api/whoami
